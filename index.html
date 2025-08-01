@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Shopping List Manager</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 Shopping List Manager</h1>
+        
+        <div class="input-section">
+            <input type="text" id="itemInput" placeholder="Enter an item..." />
+            <button class="add-btn" onclick="handleAddItem()">Add Item</button>
+            <button class="remove-btn" onclick="handleRemoveLastItem()">Remove Last Item</button>
+        </div>
+        
+        <div class="input-section">
+            <input type="text" id="searchInput" placeholder="Search items..." />
+            <button class="search-btn" onclick="handleSearch()">Search</button>
+        </div>
+        
+        <div id="messageArea"></div>
+        
+        <h3>Shopping List:</h3>
+        <ul id="shoppingListDisplay"></ul>
+        
+        <div id="searchResults"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
